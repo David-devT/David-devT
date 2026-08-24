@@ -1,6 +1,6 @@
 ![snake](https://raw.githubusercontent.com/emmanuelarchi30-alt/emmanuelarchi30-alt/output/snake-dark.svg)
 
-![David Torres](./assets/banner.svg)
+![David Torres](./banner.svg)
 
 ## Hi there
 ## Hola, soy David Torres - Full Stack Developer
