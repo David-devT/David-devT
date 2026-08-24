@@ -17,8 +17,7 @@ Desarrollador Full Stack autodidacta desde 2020 con enfoque en la construcción 
 
 Mi formación como Tecnólogo en Prevención y Control Ambiental y Técnico en Monitoreo Ambiental me otorgó una base metodológica en análisis de procesos, trabajo estructurado y resolución analítica de problemas bajo normativas técnicas.
 
-Cuento con certificación en Inteligencia Artificial por la Gobernación del Atlántico e integro herramientas de IA y CLI avanzadas en mi flujo de trabajo para optimizar tiempos de desarrollo, refactorización y pruebas de código.
-
+Cuento con certificación en udemy academy de desarrollador full stack, desarrollador Backend entre otros.
 ---
 
 ### Stack Tecnológico
