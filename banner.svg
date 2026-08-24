@@ -1,0 +1,7 @@
+<svg width="1000" height="220" viewBox="0 0 1000 220" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="a" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#161b22"/></linearGradient><linearGradient id="b" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#818cf8"/></linearGradient></defs><rect width="1000" height="220" rx="14" fill="url(#a)"/><rect x="1" y="1" width="998" height="218" rx="13" fill="none" stroke="#30363d"/><text x="50" y="55" font-family="Consolas, monospace" font-size="13" letter-spacing="3" fill="#8b949e">
+    BACHILLER · TÉCNICO EN MONITOREO AMBIENTAL · DEVELOPER JR
+  </text><text x="50" y="115" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#f0f6fc">
+    DAVID TORRES
+  </text><text x="50" y="160" font-family="Consolas, monospace" font-size="15" fill="#58a6ff">
+    Barranquilla, Atlántico · Colombia 🇨🇴
+  </text><path stroke="#30363d" d="M50 178h280"/><g transform="translate(910 60)" fill="url(#b)"><path d="M0-22 5-5l17 5L5 5 0 22-5 5l-17-5 17-5Z"/><path d="m28-14 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" opacity=".7"/></g></svg>
